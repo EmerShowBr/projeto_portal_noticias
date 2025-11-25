@@ -1,0 +1,19 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.root {
+  --brand_color_light: #60A5FA;
+  --brand_color_dark: #1D4ED8;
+  --bg_color: #0F172A;
+  --stroke_color: #1E293B;
+  --text_color_primary: #F1F5F;
+  --text_color_secondary: #CBD5E1;
+
+  --font-family: "Archivo";
+  --text-lg: Extrabold 24px/135% var(--font-family);
+  --text: Extrabold 16px/140% var(--font-family);
+  
+}
